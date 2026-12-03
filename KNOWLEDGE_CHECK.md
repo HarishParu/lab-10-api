@@ -13,5 +13,4 @@ Take a screenshot that shows the integration request and the Lambda function it 
 Name the Lambda function from your screenshot. Why did Chalice create this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07?
 
 **Your answer:**
-
-...
+API Gateway sends the request to book-analyzer-dev. Chalice made a new function because the Lab 07 `book-analyzer-dev-analyze_new_book' is built to handle S3 uploads, while @app.route handles HTTP requests, so CHalice bundles all of the routes into one seperate function in the API Gateway.
